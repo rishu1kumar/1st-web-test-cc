@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<!--
+  REPLACE ME, in this order:
+  1. "you@example.com" (x3: hero, close, footer) -> your real address
+  2. data-fill="github" / "linkedin" / "itchio" -> your real profile URLs
+  3. data-fill="looking-for" -> what you are actually looking for
+  4. data-fill="play" / "src" on Neon Drift and Grid Runner -> real URLs (or delete the rows)
+  5. "Paddle Panic" wordmark (nav + footer) -> your name, or keep it
+  6. Game titles + hooks in #work -> your real games; the sample rows show the shape
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paddle Panic: a JavaScript game developer’s portfolio</title>
+  <meta name="description" content="JavaScript game developer and second-year computer science student. Break-out running live on this page, the rest of the work in the lineup.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Chivo:wght@400;700;900&family=Silkscreen:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" aria-label="Primary">
+    <div class="container nav__inner">
+      <a class="wordmark" href="#top" aria-label="Home">Paddle&nbsp;Panic</a>
+      <ul class="nav__links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li data-nav-action><a class="btn btn--quiet" href="#contact">Get in touch</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-head">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1 id="hero-head">Breakout,<br>Playable</h1>
+          <p class="lead">I build browser games as a second-year CS student.</p>
+          <div class="hero__actions">
+            <a class="btn" href="#work">See the work</a>
+            <a class="btn btn--quiet" href="mailto:you@example.com">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero__stage">
+          <div class="crt" data-slot="game" data-kind="product" data-alt="A short clip of your featured game running full-screen">
+            <div class="game__hud">
+              <span class="visually-hidden">Live break-out demo. Use the mouse to move the paddle and keep the ball in play.</span>
+              <span class="figure num">0</span>
+              <span class="game__hint">Move the mouse to steer</span>
+            </div>
+            <canvas class="game" data-canvas="game" width="800" height="500" aria-hidden="true"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-head">
+      <div class="container">
+        <div class="index__head">
+          <h2 id="work-head">The lineup</h2>
+          <p class="lead">The one on the hero screen, plus two more. Open the source and read how each works.</p>
+        </div>
+        <div class="index__rows">
+          <article class="index__row index__row--lead">
+            <h3 class="index__title">Paddle Panic</h3>
+            <p class="index__hook">The break-out on the hero screen, canvas and vanilla JavaScript.</p>
+            <div class="index__meta">
+              <div class="tags"><span class="tag">canvas</span><span class="tag">vanilla js</span></div>
+              <div class="index__links"><a href="#top">Play it</a><a class="fill" data-fill="src" href="#">Source</a></div>
+            </div>
+          </article>
+          <article class="index__row">
+            <h3 class="index__title">Neon Drift</h3>
+            <p class="index__hook">A top-down drift racer; requestAnimationFrame and a custom physics loop.</p>
+            <div class="index__meta">
+              <div class="tags"><span class="tag">canvas</span><span class="tag">webgl</span></div>
+              <div class="index__links"><a class="fill" data-fill="play" href="#">Play</a><a class="fill" data-fill="src" href="#">Source</a></div>
+            </div>
+          </article>
+          <article class="index__row">
+            <h3 class="index__title">Grid Runner</h3>
+            <p class="index__hook">Procedural levels and a state machine for the whole game.</p>
+            <div class="index__meta">
+              <div class="tags"><span class="tag">typescript</span><span class="tag">phaser</span></div>
+              <div class="index__links"><a class="fill" data-fill="play" href="#">Play</a><a class="fill" data-fill="src" href="#">Source</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band" id="about" aria-labelledby="about-head">
+      <div class="container about__grid">
+        <div class="about__copy">
+          <h2 id="about-head">About</h2>
+          <p class="lead">Second-year computer science student who builds browser games for the love of it. Each one is a problem I chose to solve.</p>
+          <p>Right now I’m rewriting my own physics loop and learning WebGL shaders. The games on this page run in the browser, no install.</p>
+        </div>
+        <dl class="about__facts facts">
+          <div><dt>Stack</dt><dd>JavaScript, canvas, WebGL</dd></div>
+          <div><dt>Studies</dt><dd>Computer science, second year</dd></div>
+          <div><dt>Looking for</dt><dd><span class="fill" data-fill="looking-for">Internships and open source work</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="close" id="contact">
+      <section class="section">
+        <div class="container">
+          <h2>Play one, then say hi</h2>
+          <p class="lead">The games are the résumé. Pick a time to talk, or just point me at a repo to read.</p>
+          <a class="btn" href="mailto:you@example.com">Get in touch</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <p class="footer__word">Paddle&nbsp;Panic</p>
+        <p class="footer__legal">A JavaScript game developer’s portfolio. Built as a static page, no build step.</p>
+      </div>
+      <ul class="footer__links">
+        <li><a class="fill" data-fill="github" href="#">GitHub</a></li>
+        <li><a class="fill" data-fill="linkedin" href="#">LinkedIn</a></li>
+        <li><a class="fill" data-fill="itchio" href="#">itch.io</a></li>
+        <li><a href="mailto:you@example.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="game.js"></script>
+  <script>
+    /* Swaps a user-supplied image or clip into a data-slot without touching the layout.
+       hallmarkSlots({ game: 'featured.webm' }) drops a real recording over the live demo. */
+    window.hallmarkSlots = (m) => {
+      for (const [k, v] of Object.entries(m)) {
+        const s = document.querySelector(`[data-slot="${k}"]`);
+        if (!s) continue;
+        const im = new Image();
+        im.src = typeof v === 'string' ? v : v.src;
+        im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || '';
+        s.querySelectorAll(':scope > img').forEach((o) => o.remove());
+        s.prepend(im);
+      }
+    };
+    document.querySelectorAll('[data-slot] img').forEach((i) => {
+      if (i.complete && !i.naturalWidth) i.remove();
+      else i.addEventListener('error', () => i.remove(), { once: true });
+    });
+  </script>
+</body>
+</html>

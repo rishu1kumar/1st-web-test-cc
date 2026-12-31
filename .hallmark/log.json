@@ -1,0 +1,22 @@
+[
+ {
+  "shape": "Marquee Hero",
+  "theme": "arcade",
+  "hero": "Stage",
+  "nav": "slab",
+  "footer": "mast",
+  "imagery": "the product built (live break-out), no photographs",
+  "photos": [],
+  "signature": "the game running on the hero screen",
+  "sections": [
+   "Hero (live break-out)",
+   "The lineup (index)",
+   "About (statement + facts)",
+   "The close",
+   "Footer"
+  ],
+  "entry": "portfolio build for a javascript game developer",
+  "date": "2026-12-31",
+  "mode": "build"
+ }
+]
